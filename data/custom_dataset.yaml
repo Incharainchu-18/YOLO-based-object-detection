@@ -1,0 +1,10 @@
+# Update this file to match your custom object detection dataset.
+# The folder should contain images/train, images/val, labels/train, and labels/val.
+path: ../dataset
+train: images/train
+val: images/val
+
+# Replace these class names with your dataset classes.
+names:
+  0: object
+

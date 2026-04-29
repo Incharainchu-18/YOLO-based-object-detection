@@ -1,0 +1,13 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.engine
+assets/
+web_outputs/*
+results/*
+!results/.gitkeep
+runs/*
+!runs/.gitkeep
